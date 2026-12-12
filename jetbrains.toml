@@ -74,7 +74,7 @@
 "diagnostic.unnecessary" = { fg = "unused" }
 "diagnostic.deprecated" = { modifiers = ["crossed_out"] }
 
-# Interface (Islands Dark on #0c0d10)
+# Interface (Islands Dark on #16181d)
 "ui.background" = { fg = "fg", bg = "editor_bg" }
 "ui.text" = "fg"
 "ui.text.focus" = { fg = "match_blue", modifiers = ["bold"] }
@@ -127,10 +127,10 @@
 
 [palette]
 # Islands Dark UI & Editor surfaces
-editor_bg = "#0c0d10"
-caret_row = "#14161b"
-chrome_bg = "#17191f"
-lookup_bg = "#15171c"
+editor_bg = "#16181d"
+caret_row = "#1e2027"
+chrome_bg = "#21242c"
+lookup_bg = "#1f2229"
 code_bg = "#2b2d30"
 indent_guide = "#323438"
 border = "#33353b"
